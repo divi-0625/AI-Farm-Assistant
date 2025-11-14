@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Farm Voice Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Title stays at top -->
+  <h1 class="app-title">🌾 AI Farm Assistant</h1>
+
+  <!-- Center box -->
+  <main class="assistant-container">
+    <p id="instructionBlock">🎤 Tap to speak</p>
+
+    <button id="recordBtn" class="mic-button"></button>
+    <div id="waveform" class="wave"></div>
+
+    <!-- Response Area -->
+    <div class="response-box">
+      <p id="responseBlock" class="placeholder">💬 Your response will appear here...</p>
+    </div>
+
+    <audio id="audioPlayer" style="display: none;"></audio>
+  </main>
+
+  <footer class="footer">
+    <p>Made with ❤️ by Divya | 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

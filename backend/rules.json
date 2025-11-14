@@ -1,0 +1,30 @@
+{
+  "fertilizer_wheat": {
+    "keywords": ["fertilizer", "manure", "ਖਾਦ", "உற்பத்தி", "wheat", "ਗੇਂਹ", "கோதுமை"],
+    "response": "For wheat, use nitrogen-based fertilizer like urea for better growth."
+  },
+  "fertilizer_rice": {
+    "keywords": ["fertilizer", "manure", "ਖਾਦ", "உற்பத்தி", "rice", "ਚਾਵਲ", "அரிசி"],
+    "response": "For rice, use a balanced NPK fertilizer to increase yield."
+  },
+  "irrigation_wheat": {
+    "keywords": ["water", "irrigation", "ਪਾਣੀ", "நீர்", "wheat", "ਗੇਂਹ", "கோதுமை"],
+    "response": "Irrigate wheat early morning or late evening to prevent evaporation."
+  },
+  "irrigation_rice": {
+    "keywords": ["water", "irrigation", "ਪਾਣੀ", "நீர்", "rice", "ਚਾਵਲ", "அரிசி"],
+    "response": "Maintain shallow water in rice fields to keep soil moist."
+  },
+  "pest_wheat": {
+    "keywords": ["pest", "disease", "ਕੀੜੇ", "நோய்", "wheat", "ਗੇਂਹ", "கோதுமை"],
+    "response": "Check wheat crops for aphids and use organic pesticides if needed."
+  },
+  "pest_rice": {
+    "keywords": ["pest", "disease", "ਕੀੜੇ", "நோய்", "rice", "ਚਾਵਲ", "அரிசி"],
+    "response": "Inspect rice for stem borer pests and apply recommended treatment."
+  },
+  "general": {
+    "keywords": ["help", "advice", "ਸਹਾਇਤਾ", "உதவி"],
+    "response": "I will provide advice soon. Please ask about fertilizer, irrigation, or pests."
+  }
+}
